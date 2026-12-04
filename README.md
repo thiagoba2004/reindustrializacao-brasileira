@@ -20,6 +20,12 @@ Projeto independente de pesquisa econômica, histórica, institucional e compara
 | RBI-010 | [Agenda e memória](governanca/RBI-010-agenda-memoria.md) | Estado, tarefas, decisões e retomada |
 | RBI-011 | [Matriz de hipóteses](pesquisa/RBI-011-matriz-hipoteses.md) | Testes, evidências e lacunas |
 | RBI-012 | [Registro bibliográfico](pesquisa/RBI-012-bibliografia.md) | Bibliografia inicial e padrão de catalogação |
+| RBI-013 | [Quem manda no dólar? — transcrição revisada](fontes/RBI-013-transcricao-frederico-krepe.md) | Fonte audiovisual complementar de Frederico Krepe |
+| RBI-014 | [Câmbio, restrição externa e reindustrialização](analises/RBI-014-cambio-restricao-externa-e-reindustrializacao.md) | Análise crítica, auditoria parcial, diálogo com RBI-002 e hipóteses H18–H25 |
+
+## Linha transversal: câmbio e restrição externa ao crescimento
+
+RBI-013/014, incorporados em 04/12/2026, aprofundam o eixo inaugural sem substituir RBI-001/002. A linha articula ciclo financeiro global, microestrutura cambial, cobertura cambial, contas externas, propriedade de ativos, petróleo, diversificação e cadeias estratégicas. Consultar RBI-011 (H18–H25) e RBI-010 (T11–T15). Os resultados de auditoria parcial não equivalem a conclusão econométrica.
 
 ## Como retomar
 
