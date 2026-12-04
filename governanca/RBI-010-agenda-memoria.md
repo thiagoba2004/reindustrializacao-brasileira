@@ -1,5 +1,5 @@
 # RBI-010 — Agenda, memória e registro de continuidade
-Versão 1.0 | 02/12/2026 | Estado inaugural.
+Versão 1.1 | Atualização: 04/12/2026 | Origem preservada e segunda contribuição incorporada.
 
 ## Decisões expressas do Titular
 1. Preservar em documentos canônicos separados a fala integral revisada de Elias Jabbour e a análise crítica aprofundada produzida na conversa original.
@@ -31,6 +31,26 @@ Projeto ChatGPT e opção memória somente do projeto: criação/configuração 
 | T10 | Configuração | Criar Projeto ChatGPT com memória somente do projeto, instalar Instruções e testar reconhecimento dos eixos e acesso ao GitHub | Depende de configuração nativa e teste |
 
 T01 não bloqueia as demais tarefas: se o gráfico permanecer inacessível, registrar limitação e reconstruir indicador alternativo explicitamente. T02, T03, T04 e T05 podem avançar em paralelo lógico conforme ferramentas disponíveis; não interromper a pesquisa por falta de um único documento. Escopo inicial é revisável pelo Titular.
+
+## Registro de sessão — 04/12/2026
+
+Decisão do Titular: revisar a transcrição de “Quem manda no dólar?”, de Frederico Krepe, avaliar aderência e, se pertinente, publicar fonte revisada e análise crítica nos moldes de RBI-001/002. Aderência direta confirmada. A IA atribuiu IDs RBI-013/014 e estabeleceu linha transversal de câmbio e restrição externa ao crescimento, sem mudar a missão nem substituir o marco inaugural.
+
+- RBI-013 publicado, transcrição integral revisada, 26.964 unidades UTF-16, leitura de retorno idêntica; commit 4dfb878d1519a12aedd771bd4e2ea2e3ccf69570. Áudio não conferido; trechos reconstruídos marcados.
+- RBI-014 publicado, análise crítica em doze capítulos, 34.690 unidades UTF-16, leitura de retorno idêntica; commit c47de2ef89fc99a7beea22f54d2929434b21717d. Fontes persistentes, auditoria parcial documental, literatura e cenários hipotéticos.
+- Achados: existência dos textos Santos/Oreiro e relatório Scotiabank verificada; cronologia BCB de cobertura confirmada; art. 26 da Lei 14.286 modifica diretamente a Lei 11.371; art. 15 condiciona operações a requisitos prudenciais; regime constitucional de MP não equivale a 180 dias ordinários; déficit de TC de 2025 (US$67,4 bi) corroborado por divulgação da revisão; BCB out/2026 (12 meses) TC −60,6 bi, IDP 87,5 bi, reservas 365 bi no fim do mês; LC 239/2026 altera cálculo de obrigações indexadas à RCL quanto a imposto específico, não veda genericamente gasto em saúde. Dados detalhados BCB/ANP e decomposição de 2026 permanecem pendentes.
+- H18–H25 adicionadas; H10–H14 aprofundadas; novas referências B011–B017 e F009–F019. Sem estimativa causal ou revisão sistemática.
+
+## Tarefas complementares abertas (não substituem T01–T10)
+| Tarefa | Eixo | Entrega verificável | Estado |
+|---|---|---|---|
+| T11 | Origem | Conferir áudio de Krepe e reproduzir séries BCB 2000–2025 e ANP, inclusive versões estatísticas; errata se necessária | Aberta |
+| T12 | Academia/dados | Revisão de restrição externa, ciclo global e microestrutura; estimar episódio out–nov/2026 com fatores globais e domésticos | Aberta |
+| T13 | Comparado | Dossiê de regimes cambiais, controles, cobertura e restrição externa em países contrastantes | Aberta |
+| T14 | Institucional | Fichar BCB, Scotiabank, FMI e propostas de outras categorias de RBI-008; examinar legislação e competência | Aberta |
+| T15 | Síntese | Estudo de divisas líquidas por cadeia estratégica, elasticidades e cenários de instrumentos, com custos e contrafactuais | Aberta |
+
+Retomar T02–T05 e T11–T15 conforme dependências e recursos; não aguardar áudio para continuar pesquisas independentes. Seleção inicial de fontes e hipóteses é editorial, não declaração de posição econômica do Titular.
 
 ## Roteiro de retomada
 Ler README, INSTRUCOES, RBI-003, RBI-005, este arquivo, RBI-001, RBI-002 e os protocolos do eixo em trabalho. Conferir head remoto. Selecionar tarefa autorizada aberta, verificar fontes, produzir fichas e resultados concretos, atualizar matriz e agenda, publicar com mensagem de commit descritiva e leitura de retorno. Se houver bloqueio real, documentar causa e alternativas e avançar em tarefas independentes.
